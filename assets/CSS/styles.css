@@ -243,3 +243,85 @@ footer.contactos svg {
     width: 22px;
     height: 22px;
 }
+
+/* Tablet y celular */
+@media (max-width: 800px) {
+
+    /* Barra superior: logo + usuario arriba, menú abajo */
+    .barra_superior {
+        grid-template-columns: 1fr auto;
+        grid-template-areas:
+            "brand user"
+            "menu  menu";
+        padding: 12px 20px;
+        row-gap: 10px;
+    }
+
+    .barra_superior .brand      { grid-area: brand; }
+    .barra_superior nav         { grid-area: menu; }
+    .barra_superior .user-icon  { grid-area: user; }
+
+    nav.main-barra > ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+
+    nav.main-barra a {
+        padding: 8px 14px;
+        font-size: 0.85rem;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 20px 20px 0;
+    }
+
+    #frase_1 {
+        padding: 40px 0 0 0;
+        font-size: 3rem;
+        line-height: 1.1;
+    }
+
+    #slogan {
+        padding: 10px 0 20px 0;
+        font-size: 18px;
+    }
+
+    /* Caja de categorías */
+    .category-bar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 24px 0;
+        margin: 30px auto -40px;
+        padding: 20px 0;
+    }
+
+    .category-item {
+        flex: 0 0 50%;          /* 2 por fila; el último queda centrado */
+        font-size: 0.85rem;
+    }
+
+    .category-item + .category-item::before {
+        display: none;          /* sin líneas separadoras */
+    }
+}
+
+/* Celulares pequeños */
+@media (max-width: 480px) {
+    #frase_1 {
+        font-size: 2.4rem;
+    }
+
+    #slogan {
+        font-size: 16px;
+    }
+
+    .brand-name {
+        font-size: 1.15rem;
+    }
+
+    .brand-mark {
+        font-size: 1.6rem;
+    }
+}
