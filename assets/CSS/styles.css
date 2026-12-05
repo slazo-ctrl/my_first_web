@@ -2,7 +2,10 @@
 
 body {
     margin: 0;
-    background: #4a4b4b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #0B0B0B;
     font-family: "Poppins", "Segoe UI", sans-serif;
 }
 
@@ -201,7 +204,7 @@ footer.contactos {
     border-top: 1px solid rgba(245, 233, 215, 0.1);
 }
 
-footer.contactos nav.main-menu > ul {
+footer.contactos nav.main-footer > ul {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -213,7 +216,7 @@ footer.contactos nav.main-menu > ul {
 }
 
 /* Quita los estilos del menú del header (fondo dorado, márgenes, padding) */
-footer.contactos nav.main-menu > ul li {
+footer.contactos nav.main-footer > ul li {
     margin: 0;
     padding: 0;
     background: none;
@@ -221,7 +224,7 @@ footer.contactos nav.main-menu > ul li {
 }
 
 /* Cada icono dentro de un círculo */
-footer.contactos nav.main-menu a {
+footer.contactos nav.main-footer a {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -232,7 +235,7 @@ footer.contactos nav.main-menu a {
     transition: background 0.2s, border-color 0.2s, transform 0.2s;
 }
 
-footer.contactos nav.main-menu a:hover {
+footer.contactos nav.main-footer a:hover {
     background: rgba(212, 175, 55, 0.15);
     border-color: #D4AF37;
     transform: translateY(-3px);
